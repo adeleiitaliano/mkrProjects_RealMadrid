@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta http-equiv="refresh" content="2">
+<title>Stazione Meteo</title>
+
+<style>
+body {
+font-family: Arial;
+background: linear-gradient(to right, #ffffff, #e6e6e6);
+text-align: center;
+margin: 0;
+}
+
+h1 {
+background-color: #0a1f44;
+color: white;
+padding: 20px;
+}
+
+.card {
+background: white;
+margin: 20px auto;
+padding: 20px;
+border-radius: 15px;
+width: 80%;
+box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.btn {
+background-color: #d4af37;
+border: none;
+color: white;
+padding: 12px 20px;
+margin: 10px;
+font-size: 16px;
+border-radius: 8px;
+cursor: pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Stazione Meteo del Real Madrid</h1>
+
+<div class="card">
+
+<h2>Temperatura: ... °C</h2>
+<h2>Umidita: ... %</h2>
+<h2>Pressione: ... mBar</h2>
+<h2>LED: ...</h2>
+
+</div>
+
+<a href="/LED=ON">
+<button class="btn">Accendi LED</button>
+</a>
+
+<a href="/LED=OFF">
+<button class="btn">Spegni LED</button>
+</a>
+
+</body>
+</html>
